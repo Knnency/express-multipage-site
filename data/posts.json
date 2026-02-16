@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "title": "Welcome to Our Blog!",
+    "author": "Admin",
+    "date": "2026-02-16",
+    "content": "Welcome to our newly launched blog! We're excited to share insights, tips, and best practices in web development. This is just the beginning of our journey to help you build amazing web applications. Stay tuned for regular updates and exciting content."
+  },
+  {
+    "id": 2,
+    "title": "Express.js Tips & Tricks",
+    "author": "Jane Doe",
+    "date": "2026-02-15",
+    "content": "Learn how to build powerful multipage sites with Express.js. We'll cover routing, middleware, static file serving, and more. Express.js is one of the most popular Node.js frameworks and with the right techniques, you can create scalable and maintainable applications."
+  },
+  {
+    "id": 3,
+    "title": "JavaScript Best Practices",
+    "author": "John Smith",
+    "date": "2026-02-14",
+    "content": "Write clean, maintainable, and efficient JavaScript code. In this comprehensive guide, we explore naming conventions, error handling, code organization, and modern ES6+ features that will elevate your JavaScript skills to the next level."
+  },
+  {
+    "id": 4,
+    "title": "Responsive Web Design Essentials",
+    "author": "Sarah Johnson",
+    "date": "2026-02-13",
+    "content": "Master the art of creating responsive websites that look great on all devices. We'll explore CSS Grid, Flexbox, media queries, and mobile-first design principles. A responsive design is no longer optional—it's essential for modern web development."
+  },
+  {
+    "id": 5,
+    "title": "RESTful API Design Guide",
+    "author": "Mike Chen",
+    "date": "2026-02-12",
+    "content": "Discover best practices for designing RESTful APIs that are intuitive, scalable, and easy to maintain. Learn about HTTP methods, status codes, authentication, and versioning strategies that professional developers use to build robust APIs."
+  }
+]

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog - Modern Web Solutions</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>Modern Web Solutions</h1>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+      <a href="/blog">Blog</a>
+    </nav>
+  </header>
+  <main>
+    <h2>Our Blog</h2>
+    <p>Stay updated with the latest insights, tips, and best practices in web development and digital innovation.</p>
+    <div id="blog-posts">
+      <p>Loading posts...</p>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2026 Modern Web Solutions. All rights reserved.</p>
+  </footer>
+  <script>
+    fetch('/api/posts')
+      .then(response => response.json())
+      .then(posts => {
+        const container = document.getElementById('blog-posts');
+        if (!posts.length) {
+          container.innerHTML = '<p>No posts found.</p>';
+          return;
+        }
+        container.innerHTML = posts.map(post => `
+          <article class="blog-post">
+            <h2>${post.title}</h2>
+            <div class="meta">By ${post.author} on ${post.date}</div>
+            <p>${post.content}</p>
+          </article>
+        `).join('');
+      })
+      .catch(() => {
+        document.getElementById('blog-posts').innerHTML = '<p>Failed to load posts.</p>';
+      });
+  </script>
+</body>
+</html>
